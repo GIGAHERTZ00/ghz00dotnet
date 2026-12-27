@@ -161,3 +161,16 @@ $N \in \mathbb{Z}$, $M \in [2,36] \cap \mathbb{N}$として、
 N.to!string(M);
 ```
 とすると、10進のNをM進法で表記したときの結果が得られる。
+
+### コンフリした
+
+<details>
+  <summary>歌います。</summary>
+  ズォールヒ～～↑ｗｗｗｗヴィヤーンタースｗｗｗｗｗワース フェスツｗｗｗｗｗｗｗルオルｗｗｗｗｗプローイユクｗｗｗｗｗｗｗダルフェ スォーイヴォーｗｗｗｗｗスウェンネｗｗｗｗヤットゥ ヴ ヒェンヴガｒジョｊゴアｊガオガオッガｗｗｗじゃｇｊｊ
+</details>
+
+`import std;`をした際、例えば[std.range.stride](https://dlang.org/library/std/range/stride.html)と[std.utf.stride](https://dlang.org/phobos/std_utf.html#stride)がコンフリする。こういうとき、`std.range.stride`を使いたくば
+```d
+std.range.stride(A, 3);
+```
+のようにするとよい。
