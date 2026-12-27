@@ -153,3 +153,11 @@ rbt.removeKey(5);                                    // RedBlackTree([1, 2, 3, 6
 
 auto rbt2 = new RedBlackTree!(long, `a < b`,false)([1,2,3,4,5]); // 作成時に配列を突っ込んでおくこともできる
 ```
+
+### N進変換したい
+
+$N \in \mathbb{Z}$, $M \in [2,36] \cap \mathbb{N}$として、
+```d
+N.to!string(M);
+```
+とすると、10進のNをM進法で表記したときの結果が得られる。
