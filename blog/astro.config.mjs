@@ -30,5 +30,11 @@ export default defineConfig({
       rehypeKatex,
       rehypeLinkAttributes,
     ],
+    shikiConfig: {
+      themes: {
+        dark:   "ayu-dark",
+        light:  "ayu-light",
+      }
+    }
   }
 });

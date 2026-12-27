@@ -61,7 +61,13 @@ const ogpTitle = pageTitle + " | blog.ghz00.net";
     --fontColor:    #eaf4fc;
     --borderColor:  #949495;
     --accentColor:  #6CB8FF;
+    .astro-code,
+    .astro-code span {
+      color: var(--shiki-dark) !important;
+      background-color: var(--shiki-dark-bg) !important;
+    }
   }
+
 
   html {
     background-color: var(--bgColor);
@@ -86,6 +92,11 @@ const ogpTitle = pageTitle + " | blog.ghz00.net";
       max-width:  0096ch;
       min-height: 100dvh;
       padding:    calc(sign(100lvw - 96ch) * 3rem) 0;
+
+      #contents > [role="main"] {
+        min-width: 0;
+        max-width: 100%;
+      }
 
       #contents {
         border-radius:      1rem;
@@ -199,13 +210,61 @@ const ogpTitle = pageTitle + " | blog.ghz00.net";
           }
         }
       }
+      pre.astro-code {
+        padding:        1rem;
+        border-radius:  0.5rem;
+        max-width:      100%;
+        overflow-x:     auto;
+        white-space:    pre;
+      }
+      
+      pre.astro-code code {
+        white-space:    pre;
+        overflow-wrap:  normal;
+        word-break:     normal;
+      }
+
+      pre.astro-code .line {
+        counter-increment: line;
+      }
+      
+      pre.astro-code .line::before {
+        content: counter(line) " │";
+        display: inline-block;
+        width: 2.5em;
+        margin-right: 1em;
+        text-align: right;
+        opacity: 0.5;
+        user-select: none;
+      }
+
+      /*
+      code:not([class]) {
+        background-color: rgba(0, 0, 0, 0.5);
+        padding: 0 0.2rem 0 0.2rem;
+        margin:  0 0.1rem 0 0.1rem;
+        border-radius: 0.4rem;
+      }
+      */
+
+      blockquote {
+        background-color: rgba(0, 0, 0, 0.1);
+        padding:          0.01rem 0.01rem 0.01rem 1rem;
+        border-radius:    0.5rem;
+        position:         relative;
+      }
+      blockquote::before {
+        content:          "";
+        position:         absolute;
+        left:             1rem;
+        top:              1rem;
+        bottom:           1rem;
+        width:            4px;
+        background-color: rgba(255, 255, 255, 0.4);
+        border-radius:    2px;
+      }
     }
-
-
-    
   }
-
-  
   * {
     box-sizing: border-box;
   }

@@ -10,6 +10,7 @@
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",
+    "@shikijs/transformers": "^4.8.2",
     "astro": "^6.4.8",
     "rehype-katex": "^7.0.1",
     "remark-breaks": "^4.0.0",
