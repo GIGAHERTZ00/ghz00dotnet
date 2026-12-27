@@ -28,7 +28,9 @@ void main(){
 ```d
 import std.stdio,std.string,std.functional,std.conv,std.algorithm,std.range,std.traits,std.math,std.container,std.bigint,std.numeric,std.conv,std.typecons,std.uni,std.ascii,std.bitmanip,core.bitop;
 ```
-のように†力技†に頼ろう。
+のように†力技†に頼ろう。  
+
+ちなみに`dlang-tools`を入れると`rdmd`というコンパイルと実行を同時にやってくれるコマンドが使えてこれが便利。
 
 #### 使い方とか
 
@@ -45,7 +47,7 @@ void main(){
 ```
 
 ## 特に競プロに便利そうなもの
-### 統一関数呼び出し構文(UFCS)
+### 統一関数呼出構文(UFCS)
 
 正しい情報は[公式HP](https://tour.dlang.org/tour/ja/gems/uniform-function-call-syntax-ufcs)を参照されたいが、端的に言うと、
 ```d
